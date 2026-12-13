@@ -1,0 +1,7 @@
+# Local build source, raw backups, and local duplicate copy
+source/
+Sea-of-Sorrow.html
+node_modules/
+*.font
+.DS_Store
+Thumbs.db
